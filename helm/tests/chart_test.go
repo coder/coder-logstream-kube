@@ -35,6 +35,10 @@ var testCases = []testCase{
 		name:          "all_values",
 		expectedError: "",
 	},
+	{
+		name:          "deploymentname_override",
+		expectedError: "",
+	},
 }
 
 type testCase struct {
