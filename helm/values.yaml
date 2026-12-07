@@ -23,8 +23,8 @@ volumeMounts:
   # - name: "my-volume"
   #   mountPath: "/mnt/my-volume"
 
-# fullnameOverride -- Override the Deployment name. Defaults to the release name.
-fullnameOverride: ""
+# deploymentName -- Override the name for the Deployment object. Defaults to the release name.
+deploymentName: ""
 
 # args -- A list of optional arguments to supply at runtime.
 args: []
@@ -136,3 +136,4 @@ podSecurityContext: {}
 # Optional, only if your cluster requires group ownership for mounted volumes:
 # podSecurityContext:
 #   fsGroup: 65532
+

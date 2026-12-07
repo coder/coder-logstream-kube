@@ -36,7 +36,7 @@ var testCases = []testCase{
 		expectedError: "",
 	},
 	{
-		name:          "fullname_override",
+		name:          "deploymentname_override",
 		expectedError: "",
 	},
 }
